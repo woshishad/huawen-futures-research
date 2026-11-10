@@ -1,0 +1,37 @@
+{
+  "status": "通过",
+  "original_files": 4164,
+  "original_bytes": 23366947511,
+  "moved_entries": 71,
+  "compatibility_links": 75,
+  "frozen_manifests": [
+    {
+      "version": 11,
+      "entries": 496,
+      "mismatches": []
+    },
+    {
+      "version": 12,
+      "entries": 255,
+      "mismatches": []
+    },
+    {
+      "version": 13,
+      "entries": 207,
+      "mismatches": []
+    },
+    {
+      "version": 14,
+      "entries": 223,
+      "mismatches": []
+    },
+    {
+      "version": 15,
+      "entries": 243,
+      "mismatches": []
+    }
+  ],
+  "failures": [],
+  "training_started": false,
+  "backtests_rerun": false
+}

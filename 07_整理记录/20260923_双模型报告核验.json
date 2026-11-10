@@ -1,0 +1,15 @@
+{
+  "document": "01_研究总览/双模型与策略研究结论_两页版_20260923.docx",
+  "pdf": "01_研究总览/双模型与策略研究结论_两页版_20260923.pdf",
+  "pages": 2,
+  "version_numbers_in_body": false,
+  "table_metrics_verified_against": "04_实验结果/v47_历史盈利复现对照/replay_summary.csv",
+  "docx_zip_ok": true,
+  "rendered_pages_visually_reviewed": 2,
+  "body_font_pt": 11,
+  "new_training_or_backtest": false,
+  "sha256": {
+    "双模型与策略研究结论_两页版_20260923.docx": "8334dc4906847ee43e2c90a2d1242d5d9fc3e454e1641d02b8504ca52f32d57c",
+    "双模型与策略研究结论_两页版_20260923.pdf": "80c9a7bb3b355ff3fb8c7c55916e52ef2ebce1850d361a900a2bf042426b9bbd"
+  }
+}

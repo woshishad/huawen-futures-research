@@ -1,0 +1,49 @@
+# Raw market data and generated research outputs are kept locally, not in Git.
+03_数据/**
+!03_数据/**/
+!03_数据/**/*.md
+04_实验结果/**
+!04_实验结果/**/
+!04_实验结果/**/*.md
+06_运行日志/**
+!06_运行日志/**/
+!06_运行日志/**/*.md
+
+# Local editor state, Python caches, and training logs.
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+catboost_info/
+lightgbm_info/
+*.log
+
+# Common generated datasets, predictions, and model files outside the folders above.
+*.parquet
+*.feather
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.pickle
+*.cbm
+*.pt
+*.pth
+*.onnx
+*.tfevents*
+*.xlsx
+*.docx
+*.pptx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Compatibility symlinks point into ignored local-only data/results folders.
+02_研究文档/**/output
+02_研究文档/**/output_*
+05_代码/运行根目录/output
+05_代码/运行根目录/output_*
+05_代码/运行根目录/sc(1)
