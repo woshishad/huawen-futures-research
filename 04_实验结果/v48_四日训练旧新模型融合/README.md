@@ -13,13 +13,13 @@
 融合没有超过旧模型；旧模型在内部选择时就已排名第一，并非根据后三日重新选择。所有候选未通过本轮正式准入，仍为 `cash`。旧版与本轮同为四／三口径；此前 v47 的五／二口径 +740 元不是这里“当前四日模型”的结果。
 
 - [完整中文报告](../../02_研究文档/v48/四日训练旧新模型融合回测报告.md)
-- [Excel：模型指标、逐日、压力、成交及收敛](四日训练_旧新模型融合回测.xlsx)
-- [五组方案汇总](方案回测对照.csv) · [全部压力结果](final_results.csv) · [全部逐日](all_daily_results.csv)
-- [当前与融合模型预测指标](prediction_metrics.csv) · [旧方向](old_direction_metrics.csv) · [旧收益回归](old_regression_metrics.csv)
-- [模型训练样本](training_rows.csv) · [融合收敛](convergence.csv)
-- [内部排名](internal_ranking.csv) · [内部压力](internal_stress.csv) · [最终冻结选择](before_final_freeze.json)
-- [成交来源](trade_lineage.csv) · [旧机会保留与停开原因](old_entry_retention.csv) · [所有成交Parquet](all_final_trades.parquet)
-- [独立审计](audit.json) · [输入冻结](plan.json) · [交付校验](delivery.json)
+- Excel：模型指标、逐日、压力、成交及收敛（附件已清理）
+- 五组方案汇总（附件已清理） · 全部压力结果（附件已清理） · 全部逐日（附件已清理）
+- 当前与融合模型预测指标（附件已清理） · 旧方向（附件已清理） · 旧收益回归（附件已清理）
+- 模型训练样本（附件已清理） · 融合收敛（附件已清理）
+- 内部排名（附件已清理） · 内部压力（附件已清理） · 最终冻结选择（附件已清理）
+- 成交来源（附件已清理） · 旧机会保留与停开原因（附件已清理） · 所有成交Parquet（附件已清理）
+- 独立审计（附件已清理） · 输入冻结（附件已清理） · 交付校验（附件已清理）
 - [代码与运行方法](../../05_代码/运行根目录/research_v48/README.md)
 
 `runs/` 保存44组实际逐笔成交、逐行情净值、逐日成绩与配置。`predictions/` 保存临时及最终融合预测，`models/` 保存四日基础模型和融合包。标签不作为入场特征；七日均为历史开发数据。
